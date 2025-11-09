@@ -1,0 +1,63 @@
+Nonna Maria's Kitchen PRD
+1. User Problem Statement
+Who is this website for? What problem are they facing? Why do they need this tool?
+Maria and Giuseppe Rossi, a 67 and 70-year-old Italian-American couple, are facing the potential closure of their 15-year-old specialty food store in Brooklyn. Their rent increased by 40% (from $6,000 to $8,500/month), foot traffic has declined, and loyal customers have moved away or aged out. They need to generate $5,000 in monthly online sales to survive, but they have minimal digital literacy and no online presence.
+Their target customers are Italian-Americans seeking authentic flavors, food enthusiasts who appreciate artisanal products, busy families wanting restaurant-quality meals, and gift buyers looking for unique Italian food products. These customers currently cannot access Maria and Giuseppe's products unless they visit the physical store in Brooklyn.
+2. Core Features List
+Describe how you'll implement the 4 required features:
+Product Catalog System
+Users will browse a complete catalog of 10 authentic Italian products with detailed descriptions, ingredients, pricing, and high-quality photos. Each product page will include Maria and Giuseppe's personal story behind the item, preparation methods, storage instructions, and serving suggestions. Products will be organized by categories (Sauces, Meats, Pasta, Gift Boxes).
+Shopping Cart & Checkout System
+Customers can add multiple products to a persistent shopping cart that calculates subtotals, shipping costs (including special refrigerated shipping for perishables), taxes, and final totals. The cart will integrate with Stripe for secure payment processing, handling credit/debit cards and digital wallets. Users can modify quantities, remove items, and see real-time price updates.
+Mobile-Responsive Design
+The entire website will adapt seamlessly to smartphones, tablets, and desktop computers using CSS media queries and flexible layouts. Since 70% of customers shop on mobile devices, the mobile experience will be prioritized with touch-friendly buttons, easy navigation, and fast loading times.
+Family Story & Brand Building
+A compelling "About Us" section will tell Maria and Giuseppe's immigrant story, showcase their traditional cooking methods, and build emotional connection with customers. This includes photo galleries of the family at work, customer testimonials, and the history of their recipes passed down through generations.
+3. Technical Requirements
+Specify the web development implementation details:
+Programming Languages: HTML, CSS, JavaScript
+Payment Processing: Stripe API integration
+Data Storage: Replit Database
+4. Success Criteria
+How will you know your e-commerce website works?
+Customers can successfully browse all 10 products with complete descriptions and pricing
+Shopping cart accurately calculates totals including shipping costs for refrigerated items
+Stripe integration processes test payments without errors and provides transaction confirmations
+Website loads in under 3 seconds on mobile devices and displays correctly on all screen sizes
+Contact forms submit successfully and store customer inquiries
+Product inventory displays accurate stock levels and updates when items are purchased
+Site navigation is intuitive for users aged 45-75 (primary customer demographic)
+All links work correctly and there are no broken images or missing content
+5. Basic User Flow Diagram
+Homepage Visit
+Display hero image of Maria and Giuseppe in their kitchen
+Show featured products and current promotions
+Include clear navigation to product categories
+Display customer testimonials and trust signals
+Product Browsing
+User clicks on product category (Sauces, Meats, etc.)
+Display product grid with images, names, and prices
+User clicks on specific product for detailed view
+Show full product description, ingredients, and "Add to Cart" button
+Shopping Cart Process
+User adds product to cart with quantity selection
+Cart icon updates with item count
+User can continue shopping or proceed to cart review
+Cart page shows all items, quantities, and calculated totals
+User can modify quantities or remove items
+Checkout Flow
+User clicks "Checkout" button
+Stripe payment form loads with shipping information fields
+User enters payment and shipping details
+Stripe processes payment securely
+Confirmation page displays with order number and email receipt
+Mobile Optimization Check
+Test all flows on smartphone screen sizes
+Ensure touch-friendly button sizes (minimum 44px)
+Verify horizontal scrolling is not required
+Confirm text remains readable without zooming
+Customer Support
+"Contact Us" page with phone number and email
+FAQ section addressing shipping, returns, and product questions
+Option to email custom orders or special requests
+Links to social media for community building
