@@ -85,7 +85,11 @@ export default {
       fontFamily: {
         sans: ["var(--font-sans)"],
         serif: ["var(--font-serif)"],
-        mono: ["var(--font-mono)"],
+        handwritten: ["var(--font-handwritten)"],
+      },
+      fontSize: {
+        'base': '1.125rem', // 18px for older demographic
+        'lg': '1.25rem', // 20px
       },
       keyframes: {
         "accordion-down": {
